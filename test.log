@@ -1,0 +1,28 @@
+﻿
+> task-objects@0.1.0 test
+> jest --watchAll --watchAll=false
+
+node.exe : PASS src/Objects.test.ts
+строка:1 знак:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (PASS src/Objects.test.ts:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Работа с объектами
+    Манипуляции со свойствами объекта
+      Изменение объекта
+        √ Удаление поля age (4 ms)
+        √ Добавление поля income (1 ms)
+        √ Ничего не должно измениться
+    Получение свойств объекта
+      √ Выборка и объединение названий свойств объекта (1 ms)
+    Операции клонирования объектов
+      √ Клонирование 5 объектов, поверхностное (1 ms)
+      √ Клонирование 3 объектов, глубокое
+
+Test Suites: 1 passed, 1 total
+Tests:       6 passed, 6 total
+Snapshots:   0 total
+Time:        0.816 s, estimated 1 s
+Ran all test suites.
